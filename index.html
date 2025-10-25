@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- Bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+
+    <style>
+      * {
+        outline: 1px solid red;
+      }
+
+      html {
+        scroll-padding-top: 70px;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      body {
+        padding-top: 56px;
+        overflow: hidden;
+      }
+
+      .jumbotron {
+        background-color: aliceblue;
+      }
+
+      .background-header {
+        background-image: url("images/NAIL.PNG");
+        background-color: black;
+        height: 400px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        position: relative;
+      }
+
+      .service-style {
+        margin-top: 15px;
+        background-color: #fafbfc;
+        padding: 60px 0;
+      }
+
+      .text-green {
+        color: green;
+      }
+
+      .bg-red {
+        background-color: red;
+      }
+
+      .bg-red:hover {
+        background-color: green;
+        color: black;
+      }
+
+      .button-sekunder {
+        background-color: transparent;
+        border: 1px solid green;
+        color: grey;
+      }
+
+      .button-sekunder:hover {
+        background-color: green;
+        color: white;
+      }
+
+      .icon {
+        margin: 20px 0;
+      }
+
+      .cover {
+        background: no-repeat center/cover;
+      }
+
+      h2::before,
+      h2::after {
+        background-color: #0b9b6b;
+        content: "";
+        display: inline-block;
+        height: 1px;
+        position: relative;
+        vertical-align: middle;
+        width: 50%;
+      }
+      h2::before {
+        right: 0.5em;
+        margin-left: -50%;
+      }
+      h2::after {
+        left: 0.5em;
+        margin-right: -50%;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+      <div class="container-fluid">
+        <a href="#" class="navbar-brand">
+          <img src="images/NAIL.PNG" alt="#" height="40" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+              <a class="nav-link" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Service</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#product">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <header
+      class="jumbotron jumbotron-fluid background-header text-center text-white"
+    >
+      <div class="container">
+        <h1 class="display-3">Profesional Video Editor</h1>
+        <p class="lead">Disini menyediakan jasa yang kamu butuhkan</p>
+        <a href="#" class="btn btn-primary btn-lg">Order Sekarang</a>
+        <a href="#" class="btn btn-secondary btn-lg">Pelajari Dulu</a>
+      </div>
+    </header>
+
+    <!-- Services -->
+    <section
+      id="services"
+      class="service-style container-fluid"
+      style="padding-left: 15px; padding-right: 15px"
+    >
+      <div class="row text-center">
+        <div class="col-12">
+          <h2 class="display-4 mb-5">Mengapa memilih kami?</h2>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="icon">
+            <span class="fa-stack fa-2x">
+              <i class="fas fa-circle fa-stack-2x text-green"></i>
+              <i class="fas fa-list-ol fa-stack-1x text-white"></i>
+            </span>
+          </div>
+          <h3 class="mt-3 text-green">Fasilitas Oke</h3>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="icon">
+            <span class="fa-stack fa-2x">
+              <i class="fas fa-circle fa-stack-2x text-green"></i>
+              <i class="fas fa-laptop-code fa-stack-1x text-white"></i>
+            </span>
+          </div>
+          <h3 class="mt-3 text-green">Modul Lengkap</h3>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="icon">
+            <span class="fa-stack fa-2x">
+              <i class="fas fa-circle fa-stack-2x text-green"></i>
+              <i class="fas fa-money-bill fa-stack-1x text-white"></i>
+            </span>
+          </div>
+          <h3 class="mt-3 text-green">Biaya Terjangkau</h3>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="icon">
+            <span class="fa-stack fa-2x">
+              <i class="fas fa-circle fa-stack-2x text-green"></i>
+              <i class="fas fa-chart-line fa-stack-1x text-white"></i>
+            </span>
+          </div>
+          <h3 class="mt-3 text-green">Terarah</h3>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry.
+          </p>
+        </div>
+
+        <div class="col-12 pt-3 mb-5 mt-4">
+          <a href="#" class="btn text-white bg-red btn-lg" role="button"
+            >Service Lainnya</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Produk -->
+    <section id="product" class="container">
+      <div class="text-center mb-5">
+        <h2 class="display-4">Produk Kami</h2>
+      </div>
+
+      <div class="row text-center">
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img
+              class="card-img-top"
+              src="images/NAIL.PNG"
+              alt="logo"
+              style="max-height: 400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Horizontal</h4>
+              <p class="card-text">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio,
+                maxime!
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#" class="btn button-sekunder">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img
+              class="card-img-top"
+              src="images/NAIL.PNG"
+              alt="logo"
+              style="max-height: 400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Vertical</h4>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Deleniti, minima.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#" class="btn button-sekunder">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img
+              class="card-img-top"
+              src="images/NAIL.PNG"
+              alt="logo"
+              style="max-height: 400px"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Cinematic</h4>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quisquam, nemo.
+              </p>
+            </div>
+            <div class="card-footer">
+              <a href="#" class="btn button-sekunder">Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Placeholder -->
+
+    <section class="bg-light" id="about" style="margin-top: 4rem !important">
+      <div class="container">
+        <h2
+          class="display-4 text-center mb-5"
+          style="margin-top: 5rem !important"
+        >
+          ABOUT US
+        </h2>
+        <div class="row no-gutters">
+          <div class="col-12 col-md-6">
+            <div style="padding: 15px">
+              <h3 class="display-5 text-center text-green mt-3 mb-3">
+                Judul Pertama
+              </h3>
+              <p style="text-align: justify">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi,
+                quod.
+              </p>
+              <div class="col-12 pt-3 text-center">
+                <a
+                  class="btn bg-red btn-lg text-white"
+                  target="_blank"
+                  href=""
+                  role="button"
+                  >Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div
+              class="vh-100 cover"
+              style="background-image: url(images/NAIL.PNG)"
+            ></div>
+          </div>
+          <!-- gambar  2 -->
+          <div class="col-12 col-md-6">
+            <div
+              class="vh-100 cover"
+              style="background-image: url(images/NAIL.PNG)"
+            ></div>
+          </div>
+          <div class="col-12 col-md-6">
+            <div style="padding: 15px">
+              <h3 class="display-5 text-center text-green mt-3 mb-3">
+                Judul Kedua
+              </h3>
+              <p style="text-align: justify">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa,
+                nostrum.
+              </p>
+              <div class="col-12 pt-3 text-center">
+                <a
+                  class="btn bg-red btn-lg text-white"
+                  role="button"
+                  target="_blank"
+                  href=""
+                  >Selengkapnya</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact us -->
+    <section
+      class="container-fluid text-center"
+      id="contact"
+      style="background-color: ##0b9b6b; padding-top: 25px"
+    >
+      <h2 class="display-4 pb-3">contact us</h2>
+      <p class="lead pb-3">Kirim pesan untuk bergabung bersama kami</p>
+      <a href="" role="button" class="btn btn-primary btn-lg mb-4"
+        >WhatsApp Kami</a
+      >
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center bg-dark py-3">
+      <div style="text-align: center">
+        <a href="#" class="text-light mx-2"><i class="fab fa-facebook"></i></a>
+        <p class="text-secondary">&copy; 2025 - Jiros</p>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script
+      src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://kit.fontawesome.com/9fbea79de7.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
